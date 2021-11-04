@@ -3,4 +3,4 @@
 - [박상엽]()
 - [김태희]()
 - [현상협]()
-- [염재선]()
+- [염재선](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5--%EC%97%BC%EC%9E%AC%EC%84%A0)

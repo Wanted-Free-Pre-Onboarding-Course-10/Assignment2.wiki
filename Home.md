@@ -1,1 +1,1 @@
-Welcome to the Assignment2 wiki!
+## 사전 학습

@@ -4,4 +4,4 @@
 
 - [cypher query](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/cypher-query-%EC%A0%95%EB%A6%AC)
 
-- [Neo4j 관계 설정](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/neo4j-multiple-relationships-%EB%AE%A4%EC%A7%80%EC%85%98---%EC%95%A8%EB%B2%94-%EC%A1%B0%ED%9A%8C)
+- [Neo4j 관계 설정](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/neo4j-multiple-relationships)

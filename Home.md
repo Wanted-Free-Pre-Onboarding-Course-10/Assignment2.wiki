@@ -1,5 +1,5 @@
 ## 사전 학습 내용 (nest.js, GraphQl, neo4j)
-- [박지율]()
+- [박지율](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5-%EB%B0%95%EC%A7%80%EC%9C%A8)
 - [박상엽](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5-%EB%B0%95%EC%83%81%EC%97%BD)
 - [김태희]()
 - [현상협]()

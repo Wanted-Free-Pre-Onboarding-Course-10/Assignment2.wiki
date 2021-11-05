@@ -1,0 +1,25 @@
+## multiple relationships
+neo4j에서 multiple relationships가 의미하는 바는 크게 두가지인데 1번째는 한 노드에서 다른 노드에 여러 관계가 형성되는 경우를 말한다. 
+
+
+![Screen Shot 2021-11-05 at 11 34 42 AM](https://user-images.githubusercontent.com/78840341/140448810-7a86483e-3924-4c78-ac4a-d91453491468.png)
+
+위와 같이 2노드사이에 관계가 여러개 형성되는 경우를 말한다. 
+
+
+2번째로는 총 3개의 노드가 관계-관계로 연결된 경우를 말한다. 
+
+![Screen Shot 2021-11-05 at 11 34 48 AM](https://user-images.githubusercontent.com/78840341/140448817-207472f9-6b0e-4342-b4c5-359f11177b1f.png)
+
+## 요구사항 
+
+요구사항에서 뮤지션과 앨범에 직접적인 관계를 설정하지 않더라도 조회가 가능하도록 요청했다. 
+
+우선은 첫번째 관계된 자료를 조회하는 것부터 시작했다. 
+<img width="885" alt="Screen Shot 2021-11-05 at 11 37 44 AM" src="https://user-images.githubusercontent.com/78840341/140449134-6cea52ca-1cff-46d2-bfc7-c1ea25187967.png">
+
+`MATCH (a:Album {name:"WE'VE DONE SOMETHING WONDERFUL"}) - [:HAS] -> (b:Song) RETURN a,b`를 통해 특정 앨범 안에 속한 노래의 정보를 가져온다.
+
+<img width="885" alt="Screen Shot 2021-11-05 at 11 38 00 AM" src="https://user-images.githubusercontent.com/78840341/140449139-0007d037-e156-4122-bbc4-1fbd7c5be7ee.png">
+
+그리고 여기서 확장을 해서 `MATCH (a:Album {name:"WE'VE DONE SOMETHING WONDERFUL"}) - [:HAS] -> (b:Song) - [:BE_CREATED] -> (c:Musician) RETURN a,b,c` 이렇게 3개의 요소를 관계-관계를 거쳐서 조회를 하면 추가로 관계설정 없이도 자료를 조회할 수 있다.

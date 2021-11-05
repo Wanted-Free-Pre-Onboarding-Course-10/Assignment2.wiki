@@ -30,7 +30,7 @@ RETURN n
 # 노드간 관계(이름 사용자 정의) 연결 쿼리
 ```sql
 match (a: Musician), (b: Song)
-   where a.name = '염재선' AND b.name = 'peaches'
+   where a.id = 'asdfasdfasdf' AND b.id = 'asdfasdfasdf'
    create (a)-[r:SING]->(b)
    return type(r)
 ```
@@ -39,7 +39,7 @@ match (a: Musician), (b: Song)
 
 # 노드간 관계 해제 쿼리
 ```sql
-match (n :Musician{name: '염재선'})-[r:SING]->()
+match (n :Musician{id: 'asdfasdfasdf'})-[r:SING]->()
 delete r
 ```
 

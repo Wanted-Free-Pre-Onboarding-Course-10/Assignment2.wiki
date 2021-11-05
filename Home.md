@@ -2,5 +2,4 @@
 - [박지율](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5-%EB%B0%95%EC%A7%80%EC%9C%A8)
 - [박상엽](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5-%EB%B0%95%EC%83%81%EC%97%BD)
 - [김태희](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5-%EB%A9%94%EC%9D%B4%ED%94%8C-%EC%A0%91%EC%9D%80-%EA%B9%80%ED%83%9C%ED%9D%AC)
-- [현상협]()
 - [염재선](https://github.com/Wanted-Free-Pre-Onboarding-Course-10/Assignment2/wiki/%EC%82%AC%EC%A0%84%ED%95%99%EC%8A%B5--%EC%97%BC%EC%9E%AC%EC%84%A0)

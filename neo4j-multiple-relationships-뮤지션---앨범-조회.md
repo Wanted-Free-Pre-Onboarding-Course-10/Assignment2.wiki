@@ -29,3 +29,9 @@ neo4j에서 multiple relationships가 의미하는 바는 크게 두가지인데
 이 cyper 쿼리는 기존 2개의 노드 관계에서 3개의 노드의 관계로 확장한다. 
 
 이렇게 3개의 요소를 `관계-관계`를 거쳐서 조회를 하면 추가로 관계설정 없이도 `앨범`에 참여한 `뮤지션`들의 정보를 조회할 수 있다.
+
+
+<img width="885" alt="Screen Shot 2021-11-05 at 11 49 39 AM" src="https://user-images.githubusercontent.com/78840341/140450201-9d6f7dc0-5f3e-44e9-8565-2433c5a44a99.png">
+
+` MATCH (a:Musician {name:"에픽하이"}) - [:SING] -> (b:Song) - [:BELONG] -> (c:Album) RETURN a,b,c`
+반대의 경우 (`뮤지션`이 만든 `앨범`정보 조회)에는 쿼리의 시작지점과 끝나는 지점을 바꿔주기만 하면 된다.  

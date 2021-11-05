@@ -15,6 +15,8 @@ neo4j에서 multiple relationships가 의미하는 바는 크게 두가지인데
 
 요구사항에서 뮤지션과 앨범에 직접적인 관계를 설정하지 않더라도 조회가 가능하도록 요청했다. 
 
+즉 2번쨰 경우를 말하는 것이다.
+
 우선은 첫번째 관계된 자료를 조회하는 것부터 시작했다. 
 <img width="885" alt="Screen Shot 2021-11-05 at 11 37 44 AM" src="https://user-images.githubusercontent.com/78840341/140449134-6cea52ca-1cff-46d2-bfc7-c1ea25187967.png">
 

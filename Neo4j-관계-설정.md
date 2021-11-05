@@ -29,7 +29,8 @@
 [Naming rules and recommendations](https://neo4j.com/docs/cypher-manual/current/syntax/naming/)
 
 ### Node
-![Screen Shot 2021-11-05 at 2 12 10 AM](https://user-images.githubusercontent.com/78840341/140387617-63f28fef-47d2-4d4a-b1c4-3ff8e9653635.png)
+
+![Screen Shot 2021-11-05 at 2 12 05 AM](https://user-images.githubusercontent.com/78840341/140387614-9a5ad7dd-aedb-45e6-acd1-ab6c8a3cfe68.png)
 
 - Camel-case 사용하기
 - 첫단어만 uppercase 사용하기 
@@ -37,8 +38,7 @@
 
 
 ### Relations
-![Screen Shot 2021-11-05 at 2 12 05 AM](https://user-images.githubusercontent.com/78840341/140387614-9a5ad7dd-aedb-45e6-acd1-ab6c8a3cfe68.png)
-
+![Screen Shot 2021-11-05 at 2 12 10 AM](https://user-images.githubusercontent.com/78840341/140387617-63f28fef-47d2-4d4a-b1c4-3ff8e9653635.png)
 - Snake-Case 사용하기
 - 모든 단어 uppercase 사용하기
  

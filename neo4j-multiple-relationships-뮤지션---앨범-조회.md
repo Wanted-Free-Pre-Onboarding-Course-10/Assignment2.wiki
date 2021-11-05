@@ -17,11 +17,16 @@ neo4j에서 multiple relationships가 의미하는 바는 크게 두가지인데
 
 즉 2번쨰 경우를 말하는 것이다.
 
+### node1-node2 relation
+
 우선은 첫번째 관계된 자료를 조회하는 것부터 시작했다. 
 <img width="885" alt="Screen Shot 2021-11-05 at 11 37 44 AM" src="https://user-images.githubusercontent.com/78840341/140449134-6cea52ca-1cff-46d2-bfc7-c1ea25187967.png">
 
 `MATCH (a:Album {name:"WE'VE DONE SOMETHING WONDERFUL"}) - [:HAS] -> (b:Song) RETURN a,b`를 통해 특정 앨범 안에 속한 노래의 정보를 가져온다.
 
+### node1-node2-node3 relations
+
+#### 앨범- [곡] - 뮤지션
 <img width="885" alt="Screen Shot 2021-11-05 at 11 42 53 AM" src="https://user-images.githubusercontent.com/78840341/140449552-06d218d8-f570-474b-90c2-796605a56326.png">
 
 `MATCH (a:Album {name:"WE'VE DONE SOMETHING WONDERFUL"}) - [:HAS] -> (b:Song) - [:BE_CREATED] -> (c:Musician) RETURN a,b,c` 
@@ -30,6 +35,9 @@ neo4j에서 multiple relationships가 의미하는 바는 크게 두가지인데
 
 이렇게 3개의 요소를 `관계-관계`를 거쳐서 조회를 하면 추가로 관계설정 없이도 `앨범`에 참여한 `뮤지션`들의 정보를 조회할 수 있다.
 
+
+
+#### 뮤지션 - [곡] - 앨범
 
 <img width="885" alt="Screen Shot 2021-11-05 at 11 49 39 AM" src="https://user-images.githubusercontent.com/78840341/140450201-9d6f7dc0-5f3e-44e9-8565-2433c5a44a99.png">
 

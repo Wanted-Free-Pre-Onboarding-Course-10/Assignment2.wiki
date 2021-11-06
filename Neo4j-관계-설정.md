@@ -33,6 +33,7 @@
 ![Screen Shot 2021-11-05 at 2 12 05 AM](https://user-images.githubusercontent.com/78840341/140387614-9a5ad7dd-aedb-45e6-acd1-ab6c8a3cfe68.png)
 
 - Camel-case 사용하기
+
 - 첫단어만 uppercase 사용하기 
 
 
@@ -58,9 +59,6 @@
 `Song`, **BE_CREATED** `Musician` 
 
   `Album` **HAS** `Song`
-
-
-다른 의견 있으면 댓글 부탁드립니다.
 
 
 
